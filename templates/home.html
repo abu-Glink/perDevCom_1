@@ -1,0 +1,337 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+
+         <!-- home page start -->
+         {% for x in homes %}
+          <div class="homesection" id="home">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <p class="hometitle">{{ x.description1}}</p>
+                        <ul class="homeContent1">
+                            <li><p>{{ x.name1 }}</p></li>
+                            <li><img src="{{ x.image1.url }}" alt=""></li>
+                        </ul>
+                        <ul class="homeContent2">
+                            <li><img src="{{ x.image2.url }}" alt=""></li>
+                            <li><p><span id="auto-text" class="auto-text">Developer</span></p></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="row iconegap">
+                    <div class="col-lg-3">
+                        <div class="homeIcon">
+                            <ul>
+                                <li><i class="fa-solid fa-money-check"></i></li>
+                                <li><h6>{{ x.name2}}</h6>
+                                    <p>{{ x.description2}}</p>
+                                </li>
+                            </ul>
+                        <div class="seperator"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="homeIcon">
+                            <ul>
+                                <li><i class="fa-solid fa-users"></i></li>
+                                <li><h6>{{ x.namea }}</h6>
+                                    <p>{{ x.descriptiona}}</p>
+                                </li>
+                            </ul>
+                        <div class="seperator"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="homeIcon">
+                            <ul>
+                                <li><i class="fa-solid fa-user-shield"></i></li>
+                                <li><h6>{{ x.nameb }}</h6>
+                                    <p>{{ x.descriptionb}}.</p>
+                                </li>
+                            </ul>
+                        <div class="seperator"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="homeIcon">
+                            <ul>
+                                <li><i class="fa-solid fa-money-check"></i></li>
+                                <li><h6>{{ x.namec }}</h6>
+                                    <p>{{ x.descriptionc}}</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </div>
+         {% endfor %}
+         <!-- home end -->
+
+
+         
+
+
+        <!--portfolio  section start -->
+        {% for x in portfolio %}
+        <div class="portfolio" id="portfolio">
+            <p id="contact-dynamic-text" class="portfolioBgtitle text-center">PORTFOLIO</p>
+            <div class="container text-center">
+
+                <!-- Filter Buttons start -->
+                    <div class="portfolio-filters mb-4">
+                        <button class="btn aboutBtn filter-btn active" data-filter="all">All</button>
+                        <button class="btn aboutBtn filter-btn" data-filter="webdesign">Web Design</button>
+                        <button class="btn aboutBtn filter-btn" data-filter="webdevelopment">Web Development</button>
+                        <button class="btn aboutBtn filter-btn" data-filter="blog">Blog</button>
+                        <button class="btn aboutBtn filter-btn" data-filter="content">Content Creator</button>
+                    </div>
+                <!-- Filter Buttons end -->
+                <div class="row portfolio-items">
+                    <div class="col-lg-4 col-md-6 portfolio_box_item" data-category="webdesign">
+                        <div class="portfolio_box">
+                            <img src={{ x.img1.url }} alt="">
+                            <div class="overlay">
+                                <h3>{{ x.title1 }}</h3>
+                                <p>{{ x.description1 }}</p>
+                                <a href="webdesign.html" target="_self" class="portfolioBtn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio_box_item" data-category="webdevelopment">
+                        <div class="portfolio_box">
+                            <img src={{ x.img2.url }} alt="">
+                            <div class="overlay">
+                                <h3>{{ x.title2 }}</h3>
+                                <p>{{ x.description2 }}</p>
+                                <a href="#" class="portfolioBtn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio_box_item" data-category="blog">
+                        <div class="portfolio_box">
+                            <img src={{ x.img3.url }} alt="">
+                            <div class="overlay">
+                                <h3>{{ x.title3 }}</h3>
+                                <p>{{ x.description3 }}</p>
+                                <a href="#" class="portfolioBtn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio_box_item" data-category="content">
+                        <div class="portfolio_box">
+                            <img src={{ x.img4.url }} alt="">
+                            <div class="overlay">
+                                <h3>{{ x.title4 }}</h3>
+                                <p>{{ x.description4 }}</p>
+                                <a href="#" class="portfolioBtn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio_box_item" data-category="webdesign">
+                        <div class="portfolio_box">
+                            <img src={{ x.img5 }} alt="">
+                            <div class="overlay">
+                                <h3>{{ x.title5 }}</h3>
+                                <p>{{ x.description5 }}</p>
+                                <a href="#" class="portfolioBtn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio_box_item" data-category="content">
+                        <div class="portfolio_box">
+                            <img src={{ x.img6 }} alt="">
+                            <div class="overlay">
+                                <h3>{{ x.title6 }}</h3>
+                                <p>{{ x.description6 }}</p>
+                                <a href="#" class="portfolioBtn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+        
+        <!--portfolio  section end --> 
+
+
+
+
+
+
+
+        <!-- Skill Section Start -->
+        {% for x in skill %}
+        <section class="skills" id="skill">
+            <p class="skillsBgtitle text-center">SKILLS</p>
+            <div class="container">
+
+                <div class="skill-bar">
+                    <span class="skill-title">{{ x.name1 }}</span>
+                    <div class="bar-bg">
+                        <div class="bar-fill" data-percent="95"></div>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <span class="skill-title">{{ x.name2 }}</span>
+                    <div class="bar-bg">
+                        <div class="bar-fill " data-percent="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <span class="skill-title">{{ x.name3 }}</span>
+                    <div class="bar-bg">
+                        <div class="bar-fill" data-percent="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <span class="skill-title">{{ x.name4 }}</span>
+                    <div class="bar-bg">
+                        <div class="bar-fill" data-percent="80"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+       {% endfor %}
+        <!-- Skill Section End -->
+
+
+
+
+
+
+
+        <!-- pricing section start -->
+            <div class="pricing" id="pricing">
+                <p id="contact-dynamic-text" class="pricingBgtitle text-center">PRICING</p>
+                <div class="container">
+                    {% for x in pricing %}
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="pricing_box card p-5 mb-2">
+                                <h3>{{ x.name }}</h3>
+                                <h2>${{ x.nam1b }}</h2>
+                                <ul>
+                                    <li>{{ x.des1c }}</li>
+                                    <li>{{ x.des1s }}</li>
+                                    <li>{{ x.des1e }}</li>
+                                    {% comment %} <li>{{ x.nam1b }}</li> {% endcomment %}
+                                </ul>
+                                <a href="#" class="aboutBtn">Get Started</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="pricing_box card p-5 mb-2">
+                                <h3>{{ x.nam2 }}</h3>
+                                <h2>${{ x.nam2title }}</h2>
+                                <ul>
+                                    <li>{{ x.des2a }}</li>
+                                    <li>{{ x.des2b }}</li>
+                                    <li>{{ x.des2c }}</li>
+                                    {% comment %} <li>{{ x.des1e }}</li> {% endcomment %}
+                                </ul>
+                                <a href="#" class="aboutBtn">Get Started</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            <div class="pricing_box  card p-5 mb-2">
+                                <h6>{{ x.nam3a }}</h6>
+                                <h1>{{ x.nam3b }}</h1>
+                                <p>{{ x.des3 }}</p>
+                                <a href="#" class="video-btn"  data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="fa-solid fa-video"></i><span>Video Presentation</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            <!-- Video Modal -->
+            {% for x in pricing %}
+            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Vedio</h1>
+                </div>
+                <div class="modal-body">
+
+                   
+                    {% if x.video %}
+                        <video id="pricingVideo" width="100%" class="object-fit-cover" controls autoplay loop>
+                        <source src="{{ x.video.url }}" type="video/mp4">
+                        Your browser does not support the video tag.
+                        </video>
+                    {% endif %}
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                </div>
+            </div>
+            </div>
+            {% endfor %}
+        <!-- pricing section end -->
+
+
+
+
+
+
+        <!--  contact section start -->
+        <div class="contact_section" id="contact">
+            <p class="contactBgtitle">CONTACT</p>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="contact_text">
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum ad ducimus illum tempore.</p>
+                            <p><i class="fa-solid fa-mobile-screen"></i>: +880 1234 567890</p>
+                            <p><i class="fa-solid fa-envelope"></i>: sayed123729@gmail.com</p>
+                            <p><i class="fa-solid fa-location-dot"></i>: Dhaka, Bangladesh</p>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon facebook">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <span class="icon-label">Facebook</span>
+                                </a>
+                                <a href="#" class="social-icon github">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span class="icon-label">GitHub</span>
+                                </a>
+                                <a href="#" class="social-icon linkedin">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                    <span class="icon-label">LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="contact_content">
+                            <h2>Get in touch</h2>
+                            <form action="" method="POST">
+                                {% csrf_token %}
+                                <input type="text" class="form-control underline-input" placeholder="Name" name="name"><br>
+                                <input type="email" class="form-control underline-input" placeholder="Email" name="email"><br>
+                                <textarea class="form-control underline-input" rows="3" placeholder="Message" name="message"></textarea><br>
+                                <button type="submit" style="background-color: rgb(245, 146, 18); color: #000; padding: 8px 20px; border: none;">submit</button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+
+        </div>
+        <!-- contact  section start -->
+
+{% endblock content %}
+
+
+
+
+        

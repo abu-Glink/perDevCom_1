@@ -1,0 +1,45 @@
+
+
+/* Responsive CSS Media Queries */
+
+/* Max width 600px */
+@media (max-width: 600px) {
+    /* Add your styles here */
+}
+
+/* Max width 768px */
+@media (max-width: 768px) {
+    .hometitle {
+	top: 100px;
+	left: 68px;
+}
+    .homeContent1 li p {
+	font-size: 56px;
+}
+	
+    .homeContent2 li p span {
+	font-size: 35px;
+}
+.iconegap {
+	padding-top: 30px;
+}
+.seperator {
+	background-color: transparent;
+	width: 2px;
+	height: 50px;
+	position: absolute;
+	top: 0;
+	left: 250px;
+}
+
+}
+
+/* Max width 992px */
+@media (max-width: 992px){
+    /* Add your styles here */
+}
+
+/* Max width 1200px */
+@media (max-width: 1200px) {
+    /* Add your styles here */
+}
